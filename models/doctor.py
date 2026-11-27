@@ -8,4 +8,7 @@ class Doctor(Person):
         self.experience = experience
 
     def showInfo(self):
-        pass
+        print(f"Doctor ID: {self.doctorID}")
+        super().showInfo()
+        print(f"Specialization: {self.specialization}")
+        print(f"Experience: {self.experience} years")

@@ -6,4 +6,7 @@ class Person:
         self.phone = phone
 
     def showInfo(self):
-        pass
+        print(f"Name: {self.name}")
+        print(f"Surname: {self.surname}")
+        print(f"Age: {self.age}")
+        print(f"Phone: {self.phone}")
